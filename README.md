@@ -13,7 +13,7 @@ On vanilla Minecraft, the letters:
 appear disjointed and do not respect their contextual forms.
 Example:
 
-![پیکربندی گفتگو appears as پ‌ی‌ک‌ربند‌ی گ‌فت‌گ‌و](/assets/example.png)
+![پیکربندی گفتگو appears as پ‌ی‌ک‌ـربند‌ی گ‌ـفتـ‌گ‌ـو](/assets/example.png)
 
 # The fix
 Still in development :3
