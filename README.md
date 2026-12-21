@@ -1,9 +1,18 @@
-# Persian Fix
+# Minecraft Persian Fix
+This is fabric mod *in development* to fix Minecraft's horrible rendering of the Perso-Arabic additional letters' shaping.
+## The issue
+On vanilla Minecraft, the letters:
+<ul dir="ltr">
+    <li> ی </li>
+    <li> پ </li>
+    <li> ژ </li>
+    <li> ک </li>
+    <li> گ </li>
+    <li> چ </li>
+</ul>
+appear disjointed and do not respect their contextual forms.
+Example:
+![پیکربندی گفتگو appears as پ‌ی‌ک‌ربند‌ی گ‌فت‌گ‌و](example.png)
 
-## Setup
-
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
-
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+# The fix
+Still in development :3
