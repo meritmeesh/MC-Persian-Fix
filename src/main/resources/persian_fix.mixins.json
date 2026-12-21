@@ -3,7 +3,7 @@
 	"package": "merit.persian.fix.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"mixins": [
-		"ExampleMixin"
+		"FormattedBidiReorderMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

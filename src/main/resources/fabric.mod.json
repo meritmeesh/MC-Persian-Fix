@@ -3,9 +3,9 @@
 	"id": "persian_fix",
 	"version": "${version}",
 	"name": "Persian Fix",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Fixes Persian lettering",
 	"authors": [
-		"Me!"
+		"merit."
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
@@ -19,8 +19,10 @@
 			"merit.persian.fix.PersianFix"
 		]
 	},
-	"mixins": [
-		"persian_fix.mixins.json"
+	"mixins": [{
+        "config": "persian_fix.mixins.json",
+        "environment": "client"
+    }
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",

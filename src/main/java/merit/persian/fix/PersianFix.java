@@ -7,6 +7,8 @@ import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import merit.persian.fix.PersianShaper;
+
 public class PersianFix implements ModInitializer {
 	public static final String MOD_ID = "persian_fix";
 
@@ -17,11 +19,14 @@ public class PersianFix implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		// This code runs as soon as Minecraft is in a mod-load-ready state.
-		// However, some things (like resources) may still be uninitialized.
-		// Proceed with mild caution.
+		// LOGGER.info(PersianShaper.shape("پدر"));
+		// LOGGER.info(PersianShaper.shape("چتر"));
+		// LOGGER.info(PersianShaper.shape("ژاله"));
+		// LOGGER.info(PersianShaper.shape("کودک"));
+		// LOGGER.info(PersianShaper.shape("گلاب"));
+		// LOGGER.info(PersianShaper.shape("کیبورد"));
+		// LOGGER.info(PersianShaper.shape("می‌روم"));
 
-		LOGGER.info("Hello Fabric world!");
 	}
 
 	public static Identifier id(String path) {
