@@ -12,6 +12,7 @@ On vanilla Minecraft, the letters:
 </ul>
 appear disjointed and do not respect their contextual forms.
 Example:
+
 ![پیکربندی گفتگو appears as پ‌ی‌ک‌ربند‌ی گ‌فت‌گ‌و](/assets/example.png)
 
 # The fix
