@@ -20,7 +20,7 @@ After applying the mod it should appear like:
 
 # How to install
 ## Manual
-1. Install <a href="https://wiki.fabricmc.net/install">Fabric Loader</a> for Minecraft Java Edition 26.3.
+1. Install <a href="https://docs.fabricmc.net/players/installing-fabric">Fabric Loader</a> for Minecraft Java Edition 26.3.
 2. Install <a href="https://modrinth.com/mod/fabric-api">Fabric API</a> if it is not already installed.
 3. Download the latest <a href="https://github.com/meritmeesh/MC-Persian-Fix/releases">release</a> JAR.
 4. Place the JAR in your Minecraft instance's mods folder.
